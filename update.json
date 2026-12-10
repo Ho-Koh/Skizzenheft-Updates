@@ -1,10 +1,20 @@
 {
- "versionCode": 9,
- "versionName": "0.009",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.009/Skizzenheft_0.009.apk",
- "sha256": "94f5841dc2611dd9e1ee0c0ab4e65c1b476c3d7aa196d2b70ba2ff1583b16c5f",
- "size": 944004,
+ "versionCode": 10,
+ "versionName": "0.010",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.010/Skizzenheft_0.010.apk",
+ "sha256": "0d5dc291659022ba76c4fba35456726fb23e62586f3e14d6610d32856e175778",
+ "size": 948168,
  "changes": [
+  {
+   "versionCode": 10,
+   "versionName": "0.010",
+   "date": "2026-12-11",
+   "items": [
+    "Textfeld: Text wird bei größerer Systemschrift nicht mehr abgeschnitten.",
+    "Vorschauliste aller Seiten (Seitenzahl antippen).",
+    "Schalter ◀ ▶ zum Blättern in der oberen Leiste."
+   ]
+  },
   {
    "versionCode": 9,
    "versionName": "0.009",
