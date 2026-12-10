@@ -1,10 +1,22 @@
 {
- "versionCode": 7,
- "versionName": "0.007",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.007/Skizzenheft_0.007.apk",
- "sha256": "77c100bbd7f5defe7abbf7a55b85ea301fe85476633c84b8356e853a3d778764",
- "size": 919218,
+ "versionCode": 8,
+ "versionName": "0.008",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.008/Skizzenheft_0.008.apk",
+ "sha256": "5a2a85508df3939c47550cc6cd7ba3323ca13c5469505370e9b12a8e03fb743b",
+ "size": 935741,
  "changes": [
+  {
+   "versionCode": 8,
+   "versionName": "0.008",
+   "date": "2026-12-10",
+   "items": [
+    "Eigenes Dateiformat .skizze: Text, Formen, Maße und Hintergrund-PDF in einer Datei.",
+    "Eingebaute Dateiverwaltung mit Ordnern und Papierkorb; mehrere Dateien als Reiter.",
+    "Zweites Fenster für den geteilten Bildschirm.",
+    "Hilfsmaße an Formen zum Einstellen; Maße mit Maßhilfslinien, Zahl nachträglich änderbar.",
+    "Hell/Dunkel, dunkle Leisten, Bildschirm bleibt an, Ebenen umbenennbar."
+   ]
+  },
   {
    "versionCode": 7,
    "versionName": "0.007",
