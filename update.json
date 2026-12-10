@@ -1,10 +1,21 @@
 {
- "versionCode": 8,
- "versionName": "0.008",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.008/Skizzenheft_0.008.apk",
- "sha256": "5a2a85508df3939c47550cc6cd7ba3323ca13c5469505370e9b12a8e03fb743b",
- "size": 935741,
+ "versionCode": 9,
+ "versionName": "0.009",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.009/Skizzenheft_0.009.apk",
+ "sha256": "94f5841dc2611dd9e1ee0c0ab4e65c1b476c3d7aa196d2b70ba2ff1583b16c5f",
+ "size": 944004,
  "changes": [
+  {
+   "versionCode": 9,
+   "versionName": "0.009",
+   "date": "2026-12-11",
+   "items": [
+    "Textformatierung wirkt nur auf die markierten Zeichen.",
+    "Übereinanderliegende Formen: Auswahlzeiger lange halten zeigt eine Liste.",
+    "Formen gruppieren und Gruppe lösen.",
+    "Deckende Farbflächen werden richtig angezeigt."
+   ]
+  },
   {
    "versionCode": 8,
    "versionName": "0.008",
