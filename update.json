@@ -1,10 +1,20 @@
 {
- "versionCode": 3,
- "versionName": "0.003",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.003/Skizzenheft_0.003.apk",
- "sha256": "b77c491b5b4f1c6a0d5e9081427299163c35402d27d551b5a6f95ba5e6a65a8e",
- "size": 791994,
+ "versionCode": 4,
+ "versionName": "0.004",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.004/Skizzenheft_0.004.apk",
+ "sha256": "bc4fcd545d1bcb0e1491785d643d31d2d5c5b6ff25d5576b98263a602df03e33",
+ "size": 796090,
  "changes": [
+  {
+   "versionCode": 4,
+   "versionName": "0.004",
+   "date": "2026-12-10",
+   "items": [
+    "Vielecke stehen beim Aufziehen unten auf einer waagrechten Seite.",
+    "Drehgriff mit Gradanzeige an jeder Form: rastet alle 90° ein, Feineinstellung in 1°-Schritten oder als Eingabe.",
+    "Eine Form (mit Mittellinien oder Maßzahl) wird als Ganzes ausgewählt."
+   ]
+  },
   {
    "versionCode": 3,
    "versionName": "0.003",
