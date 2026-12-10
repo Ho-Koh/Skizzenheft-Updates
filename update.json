@@ -1,0 +1,18 @@
+{
+ "versionCode": 2,
+ "versionName": "0.2",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.2/Skizzenheft_0.2.apk",
+ "sha256": "c9f2cb5f500d9da1cf0634b81d1cff05c3909368a1c521dbec4397bc511d3e59",
+ "size": 787831,
+ "changes": [
+  {
+   "versionCode": 2,
+   "versionName": "0.2",
+   "date": "2026-12-10",
+   "items": [
+    "Update-Prüfung beim Start und unter Datei → Einstellungen.",
+    "Nur die letzten fünf Hintergrund-PDFs bleiben gemerkt, löschbar in den Einstellungen."
+   ]
+  }
+ ]
+}
