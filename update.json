@@ -1,10 +1,21 @@
 {
- "versionCode": 6,
- "versionName": "0.006",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.006/Skizzenheft_0.006.apk",
- "sha256": "3965f8a30cdd571739bd32c0e0ac64c6fba6245654963b18930b58b4fe72a969",
+ "versionCode": 7,
+ "versionName": "0.007",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.007/Skizzenheft_0.007.apk",
+ "sha256": "77c100bbd7f5defe7abbf7a55b85ea301fe85476633c84b8356e853a3d778764",
  "size": 919218,
  "changes": [
+  {
+   "versionCode": 7,
+   "versionName": "0.007",
+   "date": "2026-12-10",
+   "items": [
+    "Markierter Text: Die Formatleiste wirkt sofort auf ihn.",
+    "Textfelder lassen sich drehen.",
+    "Markierten Text nochmal antippen (oder „Bearbeiten“) öffnet ihn zum Ändern; beim Tippen bleibt der Hintergrund sichtbar.",
+    "Behoben: Beim Drehen mehrerer Elemente mit Maß verschwanden die übrigen."
+   ]
+  },
   {
    "versionCode": 6,
    "versionName": "0.006",
