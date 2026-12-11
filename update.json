@@ -1,10 +1,23 @@
 {
- "versionCode": 10,
- "versionName": "0.010",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.010/Skizzenheft_0.010.apk",
- "sha256": "0d5dc291659022ba76c4fba35456726fb23e62586f3e14d6610d32856e175778",
- "size": 948168,
+ "versionCode": 11,
+ "versionName": "0.011",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.011/Skizzenheft_0.011.apk",
+ "sha256": "7e04e7322cdb6b0fa8e126be3b7ef755e27969bf95ac105fae66700dc5df13f9",
+ "size": 964826,
  "changes": [
+  {
+   "versionCode": 11,
+   "versionName": "0.011",
+   "date": "2026-12-11",
+   "items": [
+    "Neues Werkzeug „Bemaßung“: Länge, Radius, Durchmesser, Winkel mit Toleranzen in NILS-Normschrift.",
+    "Oberflächen-, Form- und Lagesymbole, Bezug und Werkstückkante; alles auf eigener Ebene „Bemaßung“.",
+    "Zeigestift: die Spur verschwindet nach 5 Sekunden.",
+    "Geodreieck neben dem Lineal.",
+    "Bilder und PDF einfügen, jeweils auf eigener Ebene.",
+    "Auswahlrechteck und Lasso greifen auch über mehrere Ebenen."
+   ]
+  },
   {
    "versionCode": 10,
    "versionName": "0.010",
