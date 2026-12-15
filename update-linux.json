@@ -1,10 +1,18 @@
 {
- "versionCode": 13,
- "versionName": "0.013",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.013/Skizzenheft-Linux_0.013.tar.gz",
- "sha256": "954186c1ffd639a9e9970c90331a3e42a3df0a7a371019c1748c761577beac6f",
- "size": 961754,
+ "versionCode": 14,
+ "versionName": "0.014",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.014/Skizzenheft-Linux_0.014.tar.gz",
+ "sha256": "9dc42215229007964dfd4c37fa12092a88fb333095b406af7b7ccd454d5e4203",
+ "size": 961132,
  "changes": [
+  {
+   "versionCode": 14,
+   "versionName": "0.014",
+   "date": "2026-12-15",
+   "items": [
+    "Die Versionsnummer steht klein oben rechts im Hauptbildschirm und unter Datei → Einstellungen."
+   ]
+  },
   {
    "versionCode": 13,
    "versionName": "0.013",
