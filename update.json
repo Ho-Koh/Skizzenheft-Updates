@@ -1,10 +1,23 @@
 {
- "versionCode": 11,
- "versionName": "0.011",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.011/Skizzenheft_0.011.apk",
- "sha256": "7e04e7322cdb6b0fa8e126be3b7ef755e27969bf95ac105fae66700dc5df13f9",
- "size": 964826,
+ "versionCode": 12,
+ "versionName": "0.012",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.012/Skizzenheft_0.012.apk",
+ "sha256": "c41b6e6e25805674665dff1a8a8a4849a4ab9c807954e79989cc329b01dbd0e1",
+ "size": 977184,
  "changes": [
+  {
+   "versionCode": 12,
+   "versionName": "0.012",
+   "date": "2026-12-15",
+   "items": [
+    "Gruppieren und Auswahl funktionieren auch über mehrere Ebenen (Zeichnung und Maße zusammen).",
+    "Eine Taste für Lineal, Geodreieck und aus; das Geodreieck startet um 180° gedreht, die Gradzahlen sind lesbar.",
+    "Zeigestift zeichnet körnig mit blassem Rand.",
+    "Stiftleiste oben mit Farben und Breite für Kuli, Bleistift, Ausmalen, Textmarker und Zeigestift, einklappbar; Auswahlleiste ebenfalls oben.",
+    "Neu unter Datei → Einstellungen: Stiftprüfung zeigt, was Stift, Finger und Hand melden.",
+    "Ein Finger schließt kein Optionsfenster mehr, solange der Stift aufliegt."
+   ]
+  },
   {
    "versionCode": 11,
    "versionName": "0.011",
