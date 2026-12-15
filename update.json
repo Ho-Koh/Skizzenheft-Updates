@@ -1,10 +1,27 @@
 {
- "versionCode": 12,
- "versionName": "0.012",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.012/Skizzenheft_0.012.apk",
- "sha256": "c41b6e6e25805674665dff1a8a8a4849a4ab9c807954e79989cc329b01dbd0e1",
+ "versionCode": 14,
+ "versionName": "0.014",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.014/Skizzenheft_0.014.apk",
+ "sha256": "ed692162c2e74196c8c4d159b471368510b10fa7cfa3e00c0c3a5dd70c321fb0",
  "size": 977184,
  "changes": [
+  {
+   "versionCode": 14,
+   "versionName": "0.014",
+   "date": "2026-12-15",
+   "items": [
+    "Die Versionsnummer steht klein oben rechts im Hauptbildschirm und unter Datei → Einstellungen."
+   ]
+  },
+  {
+   "versionCode": 13,
+   "versionName": "0.013",
+   "date": "2026-12-15",
+   "items": [
+    "Maus: Lineal und Geodreieck lassen sich drehen (Mausrad, Umschalt = 5°-Schritte; rechte Taste halten und ziehen).",
+    "Linux-Fassung mit eigenem Fenster, Dateidialogen und Update-Abfrage."
+   ]
+  },
   {
    "versionCode": 12,
    "versionName": "0.012",
