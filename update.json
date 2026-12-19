@@ -1,10 +1,23 @@
 {
- "versionCode": 14,
- "versionName": "0.014",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.014/Skizzenheft_0.014.apk",
- "sha256": "ed692162c2e74196c8c4d159b471368510b10fa7cfa3e00c0c3a5dd70c321fb0",
- "size": 977184,
+ "versionCode": 15,
+ "versionName": "0.015",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.015/Skizzenheft_0.015.apk",
+ "sha256": "eacdc57887039f394d15c89b23623602d20d018597e94c389a0a7d0e7317be5e",
+ "size": 981280,
  "changes": [
+  {
+   "versionCode": 15,
+   "versionName": "0.015",
+   "date": "2026-12-19",
+   "items": [
+    "Neue Papiere: kariert 10 mm, liniert 10 mm, Millimeterpapier (1-, 5- und 10-mm-Linien).",
+    "Blattformate A0 bis A5, hoch und quer.",
+    "Rahmen mit Schriftfeld nach NILS-Vorlage, unten rechts, je Seite zuschaltbar; Logo und Text für Unternehmen/Schule wählbar (standardmäßig leer). Auf A5 hoch nicht möglich.",
+    "Drucken und Seite als Bild (PNG) exportieren.",
+    "Fangen auch auf dem Isometrie-Raster; „Am Blattraster“ lässt sich getrennt ausschalten.",
+    "Der Export nach Xournal++ entfällt; alte .xopp-Dateien lassen sich weiter öffnen."
+   ]
+  },
   {
    "versionCode": 14,
    "versionName": "0.014",
