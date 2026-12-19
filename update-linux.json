@@ -1,10 +1,23 @@
 {
- "versionCode": 14,
- "versionName": "0.014",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.014/Skizzenheft-Linux_0.014.tar.gz",
- "sha256": "9dc42215229007964dfd4c37fa12092a88fb333095b406af7b7ccd454d5e4203",
- "size": 961132,
+ "versionCode": 15,
+ "versionName": "0.015",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.015/Skizzenheft-Linux_0.015.tar.gz",
+ "sha256": "1f7b9fce788d0bada4d01aee0e6def26233b52ddc75555967360933eb550925a",
+ "size": 964186,
  "changes": [
+  {
+   "versionCode": 15,
+   "versionName": "0.015",
+   "date": "2026-12-19",
+   "items": [
+    "Neue Papiere: kariert 10 mm, liniert 10 mm, Millimeterpapier (1-, 5- und 10-mm-Linien).",
+    "Blattformate A0 bis A5, hoch und quer.",
+    "Rahmen mit Schriftfeld nach NILS-Vorlage, unten rechts, je Seite zuschaltbar; Logo und Text für Unternehmen/Schule wählbar (standardmäßig leer). Auf A5 hoch nicht möglich.",
+    "Drucken (GTK-Druckdialog) und Seite als Bild (PNG) exportieren.",
+    "Fangen auch auf dem Isometrie-Raster; „Am Blattraster“ lässt sich getrennt ausschalten.",
+    "Der Export nach Xournal++ entfällt; alte .xopp-Dateien lassen sich weiter öffnen."
+   ]
+  },
   {
    "versionCode": 14,
    "versionName": "0.014",
