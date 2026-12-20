@@ -1,10 +1,18 @@
 {
- "versionCode": 160299,
- "versionName": "0.16.2",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.2/Skizzenheft_0.16.2.apk",
- "sha256": "d31b8d74788bfa3d7aa66cb92889c85d90419410ac16c64c912456be9ade5d53",
+ "versionCode": 160301,
+ "versionName": "0.16.3-beta1",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.3-beta1/Skizzenheft_0.16.3-beta1.apk",
+ "sha256": "b8724429f7304e7e90cdd17783a6fdfe072e9a339a1cc800c0400de9f0034b31",
  "size": 985376,
  "changes": [
+  {
+   "versionCode": 160399,
+   "versionName": "0.16.3",
+   "date": "2026-12-21",
+   "items": [
+    "Radius- und Durchmessermaße rasten am Kreis, Bogen und Vieleck ein: auf den Rand oder die Mitte tippen, die Maßlinie läuft durch die Mitte und endet auf dem Rand. Das Maß geht danach mit der Form mit."
+   ]
+  },
   {
    "versionCode": 160299,
    "versionName": "0.16.2",
