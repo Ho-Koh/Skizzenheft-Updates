@@ -1,10 +1,20 @@
 {
- "versionCode": 15,
- "versionName": "0.015",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.015/Skizzenheft-Linux_0.015.tar.gz",
- "sha256": "1f7b9fce788d0bada4d01aee0e6def26233b52ddc75555967360933eb550925a",
- "size": 964186,
+ "versionCode": 160099,
+ "versionName": "0.16.0",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.0/Skizzenheft-Linux_0.16.0.tar.gz",
+ "sha256": "9298acaf30570961293d7abdf8a4b6b68d65c74a326070c4d0bd6b2b9feb79fe",
+ "size": 965846,
  "changes": [
+  {
+   "versionCode": 160099,
+   "versionName": "0.16.0",
+   "date": "2026-12-20",
+   "items": [
+    "„☰ Seite“ oben öffnet die Seitenleiste: drei Seiten in der Vorschau, darunter alle Seitenfunktionen.",
+    "„Bild oder PDF einfügen“ und „Seite als Bild (PNG) exportieren“ stehen jetzt im Seitenmenü statt unter „Datei“.",
+    "Auch auf Seiten mit PDF-Hintergrund lässt sich das Papier wählen (das PDF wird auf dieser Seite ersetzt, rückgängig machbar)."
+   ]
+  },
   {
    "versionCode": 15,
    "versionName": "0.015",
