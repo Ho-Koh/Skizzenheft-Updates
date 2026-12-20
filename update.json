@@ -1,10 +1,20 @@
 {
- "versionCode": 15,
- "versionName": "0.015",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.015/Skizzenheft_0.015.apk",
- "sha256": "eacdc57887039f394d15c89b23623602d20d018597e94c389a0a7d0e7317be5e",
+ "versionCode": 160099,
+ "versionName": "0.16.0",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.0/Skizzenheft_0.16.0.apk",
+ "sha256": "6c7f47dc70fa18afacc087a681c67cf7ade768e38f3e04cbc9b8bc542492ba0b",
  "size": 981280,
  "changes": [
+  {
+   "versionCode": 160099,
+   "versionName": "0.16.0",
+   "date": "2026-12-20",
+   "items": [
+    "„☰ Seite“ oben öffnet die Seitenleiste: drei Seiten in der Vorschau, darunter alle Seitenfunktionen.",
+    "„Bild oder PDF einfügen“ und „Seite als Bild (PNG) exportieren“ stehen jetzt im Seitenmenü statt unter „Datei“.",
+    "Auch auf Seiten mit PDF-Hintergrund lässt sich das Papier wählen (das PDF wird auf dieser Seite ersetzt, rückgängig machbar)."
+   ]
+  },
   {
    "versionCode": 15,
    "versionName": "0.015",
