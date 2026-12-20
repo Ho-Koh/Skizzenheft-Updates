@@ -1,8 +1,8 @@
 {
- "versionCode": 160103,
- "versionName": "0.16.1-beta3",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.1-beta3/Skizzenheft_0.16.1-beta3.apk",
- "sha256": "10fff8bbf17de5b4161cec68a87a9915d8345f324d1c0ae6475af5eeadfc0698",
+ "versionCode": 160104,
+ "versionName": "0.16.1-beta4",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.1-beta4/Skizzenheft_0.16.1-beta4.apk",
+ "sha256": "6a82815467d4526280e108d3c7eca647674d77992963293ac4300307c6b85bce",
  "size": 985376,
  "changes": [
   {
