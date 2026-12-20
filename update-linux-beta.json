@@ -1,0 +1,176 @@
+{
+ "versionCode": 160103,
+ "versionName": "0.16.1-beta3",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.1-beta3/Skizzenheft-Linux_0.16.1-beta3.tar.gz",
+ "sha256": "2ce60084d3e151b3465515121e1f658066e1c6e90e4dd98048ec5226e24e86a1",
+ "size": 968963,
+ "changes": [
+  {
+   "versionCode": 160199,
+   "versionName": "0.16.1",
+   "date": "2026-12-20",
+   "items": [
+    "Neuer Schalter „✎ Stift / ☝ Finger“ oben in der Leiste: im Fingermodus zeichnet ein Finger, zwei Finger verschieben und zoomen.",
+    "Im Update-Fenster lässt sich „Auch Testversionen (Beta) anbieten“ einschalten.",
+    "Formen lassen sich nachträglich dehnen und stauchen: Eckgriffe skalieren proportional, Kantengriffe nur in eine Richtung. Eingerastete Maße wandern mit und zeigen das neue Maß."
+   ]
+  },
+  {
+   "versionCode": 160099,
+   "versionName": "0.16.0",
+   "date": "2026-12-20",
+   "items": [
+    "„☰ Seite“ oben öffnet die Seitenleiste: drei Seiten in der Vorschau, darunter alle Seitenfunktionen.",
+    "„Bild oder PDF einfügen“ und „Seite als Bild (PNG) exportieren“ stehen jetzt im Seitenmenü statt unter „Datei“.",
+    "Auch auf Seiten mit PDF-Hintergrund lässt sich das Papier wählen (das PDF wird auf dieser Seite ersetzt, rückgängig machbar)."
+   ]
+  },
+  {
+   "versionCode": 15,
+   "versionName": "0.015",
+   "date": "2026-12-19",
+   "items": [
+    "Neue Papiere: kariert 10 mm, liniert 10 mm, Millimeterpapier (1-, 5- und 10-mm-Linien).",
+    "Blattformate A0 bis A5, hoch und quer.",
+    "Rahmen mit Schriftfeld nach NILS-Vorlage, unten rechts, je Seite zuschaltbar; Logo und Text für Unternehmen/Schule wählbar (standardmäßig leer). Auf A5 hoch nicht möglich.",
+    "Drucken (GTK-Druckdialog) und Seite als Bild (PNG) exportieren.",
+    "Fangen auch auf dem Isometrie-Raster; „Am Blattraster“ lässt sich getrennt ausschalten.",
+    "Der Export nach Xournal++ entfällt; alte .xopp-Dateien lassen sich weiter öffnen."
+   ]
+  },
+  {
+   "versionCode": 14,
+   "versionName": "0.014",
+   "date": "2026-12-15",
+   "items": [
+    "Die Versionsnummer steht klein oben rechts im Hauptbildschirm und unter Datei → Einstellungen."
+   ]
+  },
+  {
+   "versionCode": 13,
+   "versionName": "0.013",
+   "date": "2026-12-15",
+   "items": [
+    "Maus: Lineal und Geodreieck lassen sich drehen (Mausrad, Umschalt = 5°-Schritte; rechte Taste halten und ziehen).",
+    "Linux-Fassung mit eigenem Fenster, Dateidialogen und Update-Abfrage."
+   ]
+  },
+  {
+   "versionCode": 12,
+   "versionName": "0.012",
+   "date": "2026-12-15",
+   "items": [
+    "Gruppieren und Auswahl funktionieren auch über mehrere Ebenen (Zeichnung und Maße zusammen).",
+    "Eine Taste für Lineal, Geodreieck und aus; das Geodreieck startet um 180° gedreht, die Gradzahlen sind lesbar.",
+    "Zeigestift zeichnet körnig mit blassem Rand.",
+    "Stiftleiste oben mit Farben und Breite für Kuli, Bleistift, Ausmalen, Textmarker und Zeigestift, einklappbar; Auswahlleiste ebenfalls oben.",
+    "Neu unter Datei → Einstellungen: Stiftprüfung zeigt, was Stift, Finger und Hand melden.",
+    "Ein Finger schließt kein Optionsfenster mehr, solange der Stift aufliegt."
+   ]
+  },
+  {
+   "versionCode": 11,
+   "versionName": "0.011",
+   "date": "2026-12-11",
+   "items": [
+    "Neues Werkzeug „Bemaßung“: Länge, Radius, Durchmesser, Winkel mit Toleranzen in NILS-Normschrift.",
+    "Oberflächen-, Form- und Lagesymbole, Bezug und Werkstückkante; alles auf eigener Ebene „Bemaßung“.",
+    "Zeigestift: die Spur verschwindet nach 5 Sekunden.",
+    "Geodreieck neben dem Lineal.",
+    "Bilder und PDF einfügen, jeweils auf eigener Ebene.",
+    "Auswahlrechteck und Lasso greifen auch über mehrere Ebenen."
+   ]
+  },
+  {
+   "versionCode": 10,
+   "versionName": "0.010",
+   "date": "2026-12-11",
+   "items": [
+    "Textfeld: Text wird bei größerer Systemschrift nicht mehr abgeschnitten.",
+    "Vorschauliste aller Seiten (Seitenzahl antippen).",
+    "Schalter ◀ ▶ zum Blättern in der oberen Leiste."
+   ]
+  },
+  {
+   "versionCode": 9,
+   "versionName": "0.009",
+   "date": "2026-12-11",
+   "items": [
+    "Textformatierung wirkt nur auf die markierten Zeichen.",
+    "Übereinanderliegende Formen: Auswahlzeiger lange halten zeigt eine Liste.",
+    "Formen gruppieren und Gruppe lösen.",
+    "Deckende Farbflächen werden richtig angezeigt."
+   ]
+  },
+  {
+   "versionCode": 8,
+   "versionName": "0.008",
+   "date": "2026-12-10",
+   "items": [
+    "Eigenes Dateiformat .skizze: Text, Formen, Maße und Hintergrund-PDF in einer Datei.",
+    "Eingebaute Dateiverwaltung mit Ordnern und Papierkorb; mehrere Dateien als Reiter.",
+    "Zweites Fenster für den geteilten Bildschirm.",
+    "Hilfsmaße an Formen zum Einstellen; Maße mit Maßhilfslinien, Zahl nachträglich änderbar.",
+    "Hell/Dunkel, dunkle Leisten, Bildschirm bleibt an, Ebenen umbenennbar."
+   ]
+  },
+  {
+   "versionCode": 7,
+   "versionName": "0.007",
+   "date": "2026-12-10",
+   "items": [
+    "Markierter Text: Die Formatleiste wirkt sofort auf ihn.",
+    "Textfelder lassen sich drehen.",
+    "Markierten Text nochmal antippen (oder „Bearbeiten“) öffnet ihn zum Ändern; beim Tippen bleibt der Hintergrund sichtbar.",
+    "Behoben: Beim Drehen mehrerer Elemente mit Maß verschwanden die übrigen."
+   ]
+  },
+  {
+   "versionCode": 6,
+   "versionName": "0.006",
+   "date": "2026-12-10",
+   "items": [
+    "Lasso und Rechteck: wählbar, ob nur ganz innen liegende oder auch berührte Elemente markiert werden."
+   ]
+  },
+  {
+   "versionCode": 5,
+   "versionName": "0.005",
+   "date": "2026-12-10",
+   "items": [
+    "Textleiste: Schrift, Größe, fett, kursiv, unterstrichen, Ausrichtung, Aufzählung, Sonderzeichen und Farben.",
+    "Auswahl mit Zeiger (antippen und ziehen), Lasso oder Rechteck.",
+    "Werkzeugleiste lässt sich im Querformat scrollen, unten wird nichts mehr abgeschnitten."
+   ]
+  },
+  {
+   "versionCode": 4,
+   "versionName": "0.004",
+   "date": "2026-12-10",
+   "items": [
+    "Vielecke stehen beim Aufziehen unten auf einer waagrechten Seite.",
+    "Drehgriff mit Gradanzeige an jeder Form: rastet alle 90° ein, Feineinstellung in 1°-Schritten oder als Eingabe.",
+    "Eine Form (mit Mittellinien oder Maßzahl) wird als Ganzes ausgewählt."
+   ]
+  },
+  {
+   "versionCode": 3,
+   "versionName": "0.003",
+   "date": "2026-12-10",
+   "items": [
+    "Neue Stifte: Kuli, Bleistift/Buntstift, Ausmalmarker mit Flächenfüllung, gerader Textmarker; Breite stufenlos, Marker in drei Transparenzstufen.",
+    "Strich-, Strichpunkt- und neue Strich-Zweipunktlinie mit normgerechtem Muster: Kreuzungen und Ecken im Strich.",
+    "Konturen: Kreisbogen, Quadrat, 3-, 5-, 6- und 8-Eck, auch über die Schlüsselweite."
+   ]
+  },
+  {
+   "versionCode": 2,
+   "versionName": "0.2",
+   "date": "2026-12-10",
+   "items": [
+    "Update-Prüfung beim Start und unter Datei → Einstellungen.",
+    "Nur die letzten fünf Hintergrund-PDFs bleiben gemerkt, löschbar in den Einstellungen."
+   ]
+  }
+ ]
+}
