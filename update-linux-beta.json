@@ -1,9 +1,9 @@
 {
- "versionCode": 160104,
- "versionName": "0.16.1-beta4",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.1-beta4/Skizzenheft-Linux_0.16.1-beta4.tar.gz",
- "sha256": "2ca1c8714fbd4e649f09059d41262e98f4787e0dbbdcff2cadc1128fb15a5988",
- "size": 969679,
+ "versionCode": 160105,
+ "versionName": "0.16.1-beta5",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.1-beta5/Skizzenheft-Linux_0.16.1-beta5.tar.gz",
+ "sha256": "f5157cfcc5a371acd8b8f737af8c199a196e6f66a3474f8330fcf5c0d24ef8cb",
+ "size": 969792,
  "changes": [
   {
    "versionCode": 160199,
