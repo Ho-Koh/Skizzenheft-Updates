@@ -1,8 +1,8 @@
 {
- "versionCode": 160105,
- "versionName": "0.16.1-beta5",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.1-beta5/Skizzenheft_0.16.1-beta5.apk",
- "sha256": "3384358a483aec5290634394e415fc6ddce73a57b1655352d069dd61e4383c82",
+ "versionCode": 160199,
+ "versionName": "0.16.1",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.1/Skizzenheft_0.16.1.apk",
+ "sha256": "df80514be4dca42b23b920042adab1d9182e840330c185fdd8271df650a624bd",
  "size": 985376,
  "changes": [
   {
@@ -12,7 +12,8 @@
    "items": [
     "Neuer Schalter „✎ Stift / ☝ Finger“ oben in der Leiste: im Fingermodus zeichnet ein Finger, zwei Finger verschieben und zoomen.",
     "Im Update-Fenster lässt sich „Auch Testversionen (Beta) anbieten“ einschalten.",
-    "Formen lassen sich nachträglich dehnen und stauchen: Eckgriffe skalieren proportional, Kantengriffe nur in eine Richtung. Eingerastete Maße wandern mit und zeigen das neue Maß."
+    "Formen lassen sich nachträglich dehnen und stauchen: Eckgriffe skalieren proportional, Kantengriffe nur in eine Richtung. Eingerastete Maße wandern mit und zeigen das neue Maß.",
+    "Eingerastete Maße gehen auch beim Verschieben, Drehen und bei Maßänderungen über die Hilfsmaße mit der Form mit."
    ]
   },
   {
