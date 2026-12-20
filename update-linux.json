@@ -1,10 +1,21 @@
 {
- "versionCode": 160099,
- "versionName": "0.16.0",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.0/Skizzenheft-Linux_0.16.0.tar.gz",
- "sha256": "9298acaf30570961293d7abdf8a4b6b68d65c74a326070c4d0bd6b2b9feb79fe",
- "size": 965846,
+ "versionCode": 160199,
+ "versionName": "0.16.1",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.1/Skizzenheft-Linux_0.16.1.tar.gz",
+ "sha256": "bf550a257750a95065c19aa5ec413cec5269c5e44f3f2823210586ed167a3164",
+ "size": 969748,
  "changes": [
+  {
+   "versionCode": 160199,
+   "versionName": "0.16.1",
+   "date": "2026-12-20",
+   "items": [
+    "Neuer Schalter „✎ Stift / ☝ Finger“ oben in der Leiste: im Fingermodus zeichnet ein Finger, zwei Finger verschieben und zoomen.",
+    "Im Update-Fenster lässt sich „Auch Testversionen (Beta) anbieten“ einschalten.",
+    "Formen lassen sich nachträglich dehnen und stauchen: Eckgriffe skalieren proportional, Kantengriffe nur in eine Richtung. Eingerastete Maße wandern mit und zeigen das neue Maß.",
+    "Eingerastete Maße gehen auch beim Verschieben, Drehen und bei Maßänderungen über die Hilfsmaße mit der Form mit."
+   ]
+  },
   {
    "versionCode": 160099,
    "versionName": "0.16.0",
