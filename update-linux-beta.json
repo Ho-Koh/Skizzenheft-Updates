@@ -1,16 +1,17 @@
 {
- "versionCode": 160301,
- "versionName": "0.16.3-beta1",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.3-beta1/Skizzenheft-Linux_0.16.3-beta1.tar.gz",
- "sha256": "244e42b1184c62e9ab57ea3722d9603351275c092e4ebfc78528af38a7e8eddb",
- "size": 970236,
+ "versionCode": 160302,
+ "versionName": "0.16.3-beta2",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.3-beta2/Skizzenheft-Linux_0.16.3-beta2.tar.gz",
+ "sha256": "f8228d8037c2f970d1fa737a93049dd6ddd61dd610967bf6c64f97bb257ce8a6",
+ "size": 970746,
  "changes": [
   {
    "versionCode": 160399,
    "versionName": "0.16.3",
    "date": "2026-12-21",
    "items": [
-    "Radius- und Durchmessermaße rasten am Kreis, Bogen und Vieleck ein: auf den Rand oder die Mitte tippen, die Maßlinie läuft durch die Mitte und endet auf dem Rand. Das Maß geht danach mit der Form mit."
+    "Radius- und Durchmessermaße rasten am Kreis, Bogen und Vieleck ein: auf den Rand oder die Mitte tippen, die Maßlinie läuft durch die Mitte und endet auf dem Rand. Das Maß geht danach mit der Form mit.",
+    "„Ebenen“ öffnet jetzt eine Ebenenansicht in der Leiste unter der Seitenvorschau. Seiten und Ebenen können gleichzeitig übereinander offen sein."
    ]
   },
   {
