@@ -1,8 +1,8 @@
 {
- "versionCode": 160301,
- "versionName": "0.16.3-beta1",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.3-beta1/Skizzenheft_0.16.3-beta1.apk",
- "sha256": "b8724429f7304e7e90cdd17783a6fdfe072e9a339a1cc800c0400de9f0034b31",
+ "versionCode": 160302,
+ "versionName": "0.16.3-beta2",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.16.3-beta2/Skizzenheft_0.16.3-beta2.apk",
+ "sha256": "666ce084460b64c527f5dd8335519b04f5247dfb6de81adaad5eb45ea142fd43",
  "size": 985376,
  "changes": [
   {
@@ -10,7 +10,8 @@
    "versionName": "0.16.3",
    "date": "2026-12-21",
    "items": [
-    "Radius- und Durchmessermaße rasten am Kreis, Bogen und Vieleck ein: auf den Rand oder die Mitte tippen, die Maßlinie läuft durch die Mitte und endet auf dem Rand. Das Maß geht danach mit der Form mit."
+    "Radius- und Durchmessermaße rasten am Kreis, Bogen und Vieleck ein: auf den Rand oder die Mitte tippen, die Maßlinie läuft durch die Mitte und endet auf dem Rand. Das Maß geht danach mit der Form mit.",
+    "„Ebenen“ öffnet jetzt eine Ebenenansicht in der Leiste unter der Seitenvorschau. Seiten und Ebenen können gleichzeitig übereinander offen sein."
    ]
   },
   {
