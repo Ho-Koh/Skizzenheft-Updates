@@ -1,17 +1,45 @@
 {
- "versionCode": 160302,
- "versionName": "0.16.3-beta2",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.16.3-beta2/Skizzenheft-Linux_0.16.3-beta2.tar.gz",
- "sha256": "f8228d8037c2f970d1fa737a93049dd6ddd61dd610967bf6c64f97bb257ce8a6",
- "size": 970746,
+ "versionCode": 170012,
+ "versionName": "0.17.0-beta12",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta12/Skizzenheft-Linux_0.17.0-beta12.tar.gz",
+ "sha256": "d659438a66bf436e6c237563701f195ac0adef20a67f4367b77281658c9edaa2",
+ "size": 8483554,
  "changes": [
+  {
+   "versionCode": 170099,
+   "versionName": "0.17.0",
+   "date": "2026-12-31",
+   "items": [
+    "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar.",
+    "Neu unter „Formen → Kontur zeichnen“: eine Kontur Punkt für Punkt setzen. Die Kantenmaße (a, b, c …) stellen die Form ein.",
+    "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
+    "Neu: „Ansichten“ oben in der Leiste. Vorderansicht festlegen, Draufsicht und Seitenansichten daraus erzeugen lassen, mit verdeckten Kanten und Mittellinien. Tiefe und Abstand sind einstellbar, die Ansichten bleiben verknüpft.",
+    "Neu: „Ansichten → 3D-Modell erstellen“. Ein Werkstück aus Quadern, Zylindern, einer Kontur vom Blatt, Bohrungen und Taschen bauen, drehbar ansehen und Vorder-, Drauf- und Seitenansicht daraus zeichnen lassen. Ändert sich das Modell, ziehen Ansichten und Maße nach.",
+    "3D-Modell: Größe und Lage stehen getrennt. Die Lage lässt sich „mittig zu“ Werkstück oder einem früheren Schritt verankern und bleibt dann bei jeder Änderung mittig. Neu sind Rundungen und Fasen (Kanten im Bild antippen) sowie wählbare Radien an den Enden und am Grund von Nuten, Taschen und Absätzen.",
+    "Maßstab je Seite: unter „Ansichten“ die üblichen Maßstäbe oder eine freie Angabe wie 1:2,5. Ansichten und Maße passen sich an, die Maßzahlen nennen weiter die wirkliche Größe.",
+    "Mehrere Ansichten zusammen lassen sich nicht mehr verzerren, ihre Griffe ändern nur den Abstand.",
+    "Einzelne Linien, vor allem Mittellinien, greifen: im Werkzeug „Auswahl“ lange halten, dann am Ende verlängern oder kürzen und in der Mitte verschieben.",
+    "„Stempel“ heißt jetzt „Symbole“: Zeichnungssymbole wie Schnittverlauf, Ansichtspfeil, Einzelheit, Bruchlinie, Senkungen, Neigung, Projektionsmethode und Schweißnähte. Die bisherigen Stempel stehen dort unter „Korrektur“.",
+    "Oben umschalten zwischen „Zeichnen“, „3D-Modelle“ und „Schreiben“: jede Arbeitsweise zeigt nur die passenden Werkzeuge. Was fehlt, lässt sich unter „Werkzeugleiste anordnen“ einschalten.",
+    "Gewinde im 3D-Modell: M2 bis M30 aus der Liste oder eigene Werte, mit Kerndurchmesser, nutzbarer Gewindetiefe und Bohrspitze. Die Ansichten zeigen sie vereinfacht mit schmaler Linie und Dreiviertelkreis, Maße daran bekommen ein M.",
+    "3D-Dateien importieren (STEP und STL): drehen, bohren, Taschen ergänzen und Ansichten daraus zeichnen. Die Datei wird in der Skizze mitgespeichert. Auch ganze Baugruppen als STL gehen; bei auffälliger Größe fragt die App nach der Einheit.",
+    "Maße fangen nur noch Konturen und Mittellinien und enden genau darauf, auch an schrägen Kanten. Beim Verschieben bleiben sie an der Kontur; ausgewählte Maße zeigen ihre Punkte, die sich auf der Kontur verschieben lassen.",
+    "Ebenen: Die aktive Ebene lässt sich ausblenden, die Anzeige stimmt wieder, und die Leiste ist so breit wie die Namen.",
+    "Die offenen Dateien stehen jetzt in einer Ausklappliste, in der Leiste steht nur ihre Zahl.",
+    "Maße heißen nach dem, was sie messen: Breite, Höhe, Tiefe, Durchmesser, Radius. An geraden Kanten entsteht kein Durchmesser mehr.",
+    "Farbe und Breite der Stifte stehen nur noch in der Leiste oben, nichts überdeckt sich mehr. Erneutes Tippen auf den Stift klappt sie auf und zu.",
+    "Die Werkzeugleiste lässt sich anordnen: Schalter lange drücken oder Datei → Einstellungen → „Werkzeugleiste anordnen“."
+   ]
+  },
   {
    "versionCode": 160399,
    "versionName": "0.16.3",
    "date": "2026-12-21",
    "items": [
     "Radius- und Durchmessermaße rasten am Kreis, Bogen und Vieleck ein: auf den Rand oder die Mitte tippen, die Maßlinie läuft durch die Mitte und endet auf dem Rand. Das Maß geht danach mit der Form mit.",
-    "„Ebenen“ öffnet jetzt eine Ebenenansicht in der Leiste unter der Seitenvorschau. Seiten und Ebenen können gleichzeitig übereinander offen sein."
+    "„Ebenen“ öffnet jetzt eine Ebenenansicht in der Leiste unter der Seitenvorschau. Seiten und Ebenen können gleichzeitig übereinander offen sein.",
+    "Das Werkzeug „Geometrie“ heißt jetzt „Formen“ und hat ein neues Symbol.",
+    "Neu unter „Formen → Form erkennen“: Kreis, Ellipse, Dreieck, Viereck oder Vieleck frei zeichnen, auch in mehreren Strichen. Bei Absetzen oder Lücke wird vor dem Umwandeln gefragt, „Rückgängig“ holt die Striche zurück."
    ]
   },
   {
