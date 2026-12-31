@@ -1,9 +1,9 @@
 {
- "versionCode": 170013,
- "versionName": "0.17.0-beta13",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta13/Skizzenheft-Linux_0.17.0-beta13.tar.gz",
- "sha256": "315d276c948dee3becfb1b4af41f087dce49bb786edbd805af58e5052b3dc030",
- "size": 8492717,
+ "versionCode": 170014,
+ "versionName": "0.17.0-beta14",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta14/Skizzenheft-Linux_0.17.0-beta14.tar.gz",
+ "sha256": "8ad736cf92b8bdd9e5a884bb478eb19cf6b375dbc19a2673be624271e1494957",
+ "size": 8491797,
  "changes": [
   {
    "versionCode": 170099,
@@ -31,6 +31,7 @@
     "Bemaßung: Die Maßzahl steht sofort da und hat einen Griff. Sie lässt sich auf der Maßlinie und nach außen schieben, dann liegen auch die Pfeile außen, ebenso bei Platzmangel. Die Maßlinie rastet alle 10 mm vor der Körperkante ein. Ausgewählte Maße zeigen wieder das Fenster mit allen Angaben.",
     "Text: Links, Mitte und Rechts gelten für die einzelne Zeile, Nummerierungen und Aufzählungen laufen mit Enter weiter.",
     "Formenerkennung schlägt regelmäßige Formen mit runden Maßen vor (auch gleichschenkliges und rechtwinkliges Dreieck, Trapez). Form, Werte und Rundung lassen sich im Fenster ändern, „Striche behalten“ nimmt den Vorschlag zurück.",
+    "Markierte Objekte und Texte lassen sich auf eine andere oder eine neue Ebene legen: Auswahl → „Ebene …“. Ansichten aus dem 3D-Modell behalten die Aufteilung, wenn sich das Modell ändert.",
     "Strichstärken nach Liniengruppe je Blatt: 0,35, 0,5, 0,7 oder 1 mm für breite Linien, schmale Linien und Schrift passen sich an.",
     "Die Werkzeugleiste lässt sich anordnen: Schalter lange drücken oder Datei → Einstellungen → „Werkzeugleiste anordnen“."
    ]
