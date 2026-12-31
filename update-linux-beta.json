@@ -1,9 +1,9 @@
 {
- "versionCode": 170015,
- "versionName": "0.17.0-beta15",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta15/Skizzenheft-Linux_0.17.0-beta15.tar.gz",
- "sha256": "cd4b0b22dc684f5603390c7674b59abe6670698ba2aae142611f7516b46db66a",
- "size": 8503199,
+ "versionCode": 170016,
+ "versionName": "0.17.0-beta16",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta16/Skizzenheft-Linux_0.17.0-beta16.tar.gz",
+ "sha256": "20c2e5d01b185f40f6f68c52ef5e2e0e51bd082402b28b1347c6ba5f142b1bea",
+ "size": 8506083,
  "changes": [
   {
    "versionCode": 170099,
@@ -33,6 +33,9 @@
     "Formenerkennung schlägt regelmäßige Formen mit runden Maßen vor (auch gleichschenkliges und rechtwinkliges Dreieck, Trapez). Form, Werte und Rundung lassen sich im Fenster ändern, „Striche behalten“ nimmt den Vorschlag zurück.",
     "StarNote-Notizen (.note) öffnen und in Skizzen umwandeln, einzeln oder unter „Meine Skizzen“ alle Notizen eines Ordners auf einmal. Die Notizen bleiben unverändert.",
     "Markierte Objekte und Texte lassen sich auf eine andere oder eine neue Ebene legen: Auswahl → „Ebene …“. Ansichten aus dem 3D-Modell behalten die Aufteilung, wenn sich das Modell ändert.",
+    "Neu: „Details“ unter „Meine Skizzen“ (⋯) und im Menü „Datei“ zeigt Pfad, Größe, Änderungszeit, Seiten, Blattgröße und mehr.",
+    "Gruppieren ist immer erreichbar: Bei nur einem gewählten Teil lassen sich weitere antippen. „Gruppe lösen“ gilt nur für selbst gebildete Gruppen.",
+    "Schmaleres Menüband, kräftigere Schrift oben und in der Werkzeugleiste. Die Stiftfarben unten in der Leiste sind entfallen.",
     "Strichstärken nach Liniengruppe je Blatt: 0,35, 0,5, 0,7 oder 1 mm für breite Linien, schmale Linien und Schrift passen sich an.",
     "Die Werkzeugleiste lässt sich anordnen: Schalter lange drücken oder Datei → Einstellungen → „Werkzeugleiste anordnen“."
    ]
