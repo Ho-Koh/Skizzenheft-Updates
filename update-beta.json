@@ -1,9 +1,9 @@
 {
- "versionCode": 170014,
- "versionName": "0.17.0-beta14",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta14/Skizzenheft_0.17.0-beta14.apk",
- "sha256": "7ac5a1b9d7c34f574bc90d29fa1c68897e08aabd72748e1f429079f7bb55f14e",
- "size": 8474116,
+ "versionCode": 170015,
+ "versionName": "0.17.0-beta15",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta15/Skizzenheft_0.17.0-beta15.apk",
+ "sha256": "f200faa8f926d3a2ff8a4784fe2d83b29f5c41f61b496ea20c2331cbe3345b1e",
+ "size": 8482379,
  "changes": [
   {
    "versionCode": 170099,
@@ -31,6 +31,7 @@
     "Bemaßung: Die Maßzahl steht sofort da und hat einen Griff. Sie lässt sich auf der Maßlinie und nach außen schieben, dann liegen auch die Pfeile außen, ebenso bei Platzmangel. Die Maßlinie rastet alle 10 mm vor der Körperkante ein. Ausgewählte Maße zeigen wieder das Fenster mit allen Angaben.",
     "Text: Links, Mitte und Rechts gelten für die einzelne Zeile, Nummerierungen und Aufzählungen laufen mit Enter weiter.",
     "Formenerkennung schlägt regelmäßige Formen mit runden Maßen vor (auch gleichschenkliges und rechtwinkliges Dreieck, Trapez). Form, Werte und Rundung lassen sich im Fenster ändern, „Striche behalten“ nimmt den Vorschlag zurück.",
+    "StarNote-Notizen (.note) öffnen und in Skizzen umwandeln, einzeln oder unter „Meine Skizzen“ alle Notizen eines Ordners auf einmal. Die Notizen bleiben unverändert.",
     "Markierte Objekte und Texte lassen sich auf eine andere oder eine neue Ebene legen: Auswahl → „Ebene …“. Ansichten aus dem 3D-Modell behalten die Aufteilung, wenn sich das Modell ändert.",
     "Strichstärken nach Liniengruppe je Blatt: 0,35, 0,5, 0,7 oder 1 mm für breite Linien, schmale Linien und Schrift passen sich an.",
     "Die Werkzeugleiste lässt sich anordnen: Schalter lange drücken oder Datei → Einstellungen → „Werkzeugleiste anordnen“."
