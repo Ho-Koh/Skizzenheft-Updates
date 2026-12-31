@@ -1,9 +1,9 @@
 {
- "versionCode": 170012,
- "versionName": "0.17.0-beta12",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta12/Skizzenheft_0.17.0-beta12.apk",
- "sha256": "eb6d9adda5d515025c8c08230a7047d8dba5615feca21fae2b338dea59f306ef",
- "size": 8461828,
+ "versionCode": 170013,
+ "versionName": "0.17.0-beta13",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta13/Skizzenheft_0.17.0-beta13.apk",
+ "sha256": "91aa69eb4807113530cbb1f071cc7b335dc8aa0c07cdc87c5e7947345fbccaf7",
+ "size": 8470020,
  "changes": [
   {
    "versionCode": 170099,
@@ -27,7 +27,11 @@
     "Ebenen: Die aktive Ebene lässt sich ausblenden, die Anzeige stimmt wieder, und die Leiste ist so breit wie die Namen.",
     "Die offenen Dateien stehen jetzt in einer Ausklappliste, in der Leiste steht nur ihre Zahl.",
     "Maße heißen nach dem, was sie messen: Breite, Höhe, Tiefe, Durchmesser, Radius. An geraden Kanten entsteht kein Durchmesser mehr.",
-    "Farbe und Breite der Stifte stehen nur noch in der Leiste oben, nichts überdeckt sich mehr. Erneutes Tippen auf den Stift klappt sie auf und zu.",
+    "Farbe und Breite der Stifte stehen im Fenster des Werkzeugs: noch einmal auf den Stift tippen. Die fünf Farben lassen sich mit ✎ selbst festlegen, „Standard“ stellt sie zurück.",
+    "Bemaßung: Die Maßzahl steht sofort da und hat einen Griff. Sie lässt sich auf der Maßlinie und nach außen schieben, dann liegen auch die Pfeile außen, ebenso bei Platzmangel. Die Maßlinie rastet alle 10 mm vor der Körperkante ein. Ausgewählte Maße zeigen wieder das Fenster mit allen Angaben.",
+    "Text: Links, Mitte und Rechts gelten für die einzelne Zeile, Nummerierungen und Aufzählungen laufen mit Enter weiter.",
+    "Formenerkennung schlägt regelmäßige Formen mit runden Maßen vor (auch gleichschenkliges und rechtwinkliges Dreieck, Trapez). Form, Werte und Rundung lassen sich im Fenster ändern, „Striche behalten“ nimmt den Vorschlag zurück.",
+    "Strichstärken nach Liniengruppe je Blatt: 0,35, 0,5, 0,7 oder 1 mm für breite Linien, schmale Linien und Schrift passen sich an.",
     "Die Werkzeugleiste lässt sich anordnen: Schalter lange drücken oder Datei → Einstellungen → „Werkzeugleiste anordnen“."
    ]
   },
