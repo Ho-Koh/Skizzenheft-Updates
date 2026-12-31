@@ -1,9 +1,9 @@
 {
- "versionCode": 170011,
- "versionName": "0.17.0-beta11",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta11/Skizzenheft_0.17.0-beta11.apk",
- "sha256": "30adf3df71be4eb563b20e313d6952e759902e24c9882451a573b8c62dd64d1d",
- "size": 8445376,
+ "versionCode": 170012,
+ "versionName": "0.17.0-beta12",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta12/Skizzenheft_0.17.0-beta12.apk",
+ "sha256": "eb6d9adda5d515025c8c08230a7047d8dba5615feca21fae2b338dea59f306ef",
+ "size": 8461828,
  "changes": [
   {
    "versionCode": 170099,
@@ -15,6 +15,12 @@
     "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
     "Neu: „Ansichten“ oben in der Leiste. Vorderansicht festlegen, Draufsicht und Seitenansichten daraus erzeugen lassen, mit verdeckten Kanten und Mittellinien. Tiefe und Abstand sind einstellbar, die Ansichten bleiben verknüpft.",
     "Neu: „Ansichten → 3D-Modell erstellen“. Ein Werkstück aus Quadern, Zylindern, einer Kontur vom Blatt, Bohrungen und Taschen bauen, drehbar ansehen und Vorder-, Drauf- und Seitenansicht daraus zeichnen lassen. Ändert sich das Modell, ziehen Ansichten und Maße nach.",
+    "3D-Modell: Größe und Lage stehen getrennt. Die Lage lässt sich „mittig zu“ Werkstück oder einem früheren Schritt verankern und bleibt dann bei jeder Änderung mittig. Neu sind Rundungen und Fasen (Kanten im Bild antippen) sowie wählbare Radien an den Enden und am Grund von Nuten, Taschen und Absätzen.",
+    "Maßstab je Seite: unter „Ansichten“ die üblichen Maßstäbe oder eine freie Angabe wie 1:2,5. Ansichten und Maße passen sich an, die Maßzahlen nennen weiter die wirkliche Größe.",
+    "Mehrere Ansichten zusammen lassen sich nicht mehr verzerren, ihre Griffe ändern nur den Abstand.",
+    "Einzelne Linien, vor allem Mittellinien, greifen: im Werkzeug „Auswahl“ lange halten, dann am Ende verlängern oder kürzen und in der Mitte verschieben.",
+    "„Stempel“ heißt jetzt „Symbole“: Zeichnungssymbole wie Schnittverlauf, Ansichtspfeil, Einzelheit, Bruchlinie, Senkungen, Neigung, Projektionsmethode und Schweißnähte. Die bisherigen Stempel stehen dort unter „Korrektur“.",
+    "Oben umschalten zwischen „Zeichnen“, „3D-Modelle“ und „Schreiben“: jede Arbeitsweise zeigt nur die passenden Werkzeuge. Was fehlt, lässt sich unter „Werkzeugleiste anordnen“ einschalten.",
     "Gewinde im 3D-Modell: M2 bis M30 aus der Liste oder eigene Werte, mit Kerndurchmesser, nutzbarer Gewindetiefe und Bohrspitze. Die Ansichten zeigen sie vereinfacht mit schmaler Linie und Dreiviertelkreis, Maße daran bekommen ein M.",
     "3D-Dateien importieren (STEP und STL): drehen, bohren, Taschen ergänzen und Ansichten daraus zeichnen. Die Datei wird in der Skizze mitgespeichert. Auch ganze Baugruppen als STL gehen; bei auffälliger Größe fragt die App nach der Einheit.",
     "Maße fangen nur noch Konturen und Mittellinien und enden genau darauf, auch an schrägen Kanten. Beim Verschieben bleiben sie an der Kontur; ausgewählte Maße zeigen ihre Punkte, die sich auf der Kontur verschieben lassen.",
