@@ -1,15 +1,16 @@
 {
- "versionCode": 170016,
- "versionName": "0.17.0-beta16",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta16/Skizzenheft-Linux_0.17.0-beta16.tar.gz",
- "sha256": "20c2e5d01b185f40f6f68c52ef5e2e0e51bd082402b28b1347c6ba5f142b1bea",
- "size": 8506083,
+ "versionCode": 170017,
+ "versionName": "0.17.0-beta17",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta17/Skizzenheft-Linux_0.17.0-beta17.tar.gz",
+ "sha256": "64a3e6d16ca20c362d7e9b266c0fc94c871110ac9e7d110e84297f7742073912",
+ "size": 8515438,
  "changes": [
   {
    "versionCode": 170099,
    "versionName": "0.17.0",
    "date": "2026-12-31",
    "items": [
+    "Neu: Maße beim Erstellen einblenden. An Konturen auf dem Blatt und an Körpern im 3D-Modell stehen die Maße direkt am Bild, antippen und den Wert eingeben. Mit „＋ Maß“ kommen eigene dazu, etwa der Abstand einer Bohrung von rechts. Sichtbar sind sie nur beim Erstellen und bei Auswahl.",
     "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar.",
     "Neu unter „Formen → Kontur zeichnen“: eine Kontur Punkt für Punkt setzen. Die Kantenmaße (a, b, c …) stellen die Form ein.",
     "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
