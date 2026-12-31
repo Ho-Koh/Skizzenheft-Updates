@@ -1,9 +1,9 @@
 {
- "versionCode": 170012,
- "versionName": "0.17.0-beta12",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta12/Skizzenheft-Linux_0.17.0-beta12.tar.gz",
- "sha256": "d659438a66bf436e6c237563701f195ac0adef20a67f4367b77281658c9edaa2",
- "size": 8483554,
+ "versionCode": 170013,
+ "versionName": "0.17.0-beta13",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta13/Skizzenheft-Linux_0.17.0-beta13.tar.gz",
+ "sha256": "315d276c948dee3becfb1b4af41f087dce49bb786edbd805af58e5052b3dc030",
+ "size": 8492717,
  "changes": [
   {
    "versionCode": 170099,
@@ -27,7 +27,11 @@
     "Ebenen: Die aktive Ebene lässt sich ausblenden, die Anzeige stimmt wieder, und die Leiste ist so breit wie die Namen.",
     "Die offenen Dateien stehen jetzt in einer Ausklappliste, in der Leiste steht nur ihre Zahl.",
     "Maße heißen nach dem, was sie messen: Breite, Höhe, Tiefe, Durchmesser, Radius. An geraden Kanten entsteht kein Durchmesser mehr.",
-    "Farbe und Breite der Stifte stehen nur noch in der Leiste oben, nichts überdeckt sich mehr. Erneutes Tippen auf den Stift klappt sie auf und zu.",
+    "Farbe und Breite der Stifte stehen im Fenster des Werkzeugs: noch einmal auf den Stift tippen. Die fünf Farben lassen sich mit ✎ selbst festlegen, „Standard“ stellt sie zurück.",
+    "Bemaßung: Die Maßzahl steht sofort da und hat einen Griff. Sie lässt sich auf der Maßlinie und nach außen schieben, dann liegen auch die Pfeile außen, ebenso bei Platzmangel. Die Maßlinie rastet alle 10 mm vor der Körperkante ein. Ausgewählte Maße zeigen wieder das Fenster mit allen Angaben.",
+    "Text: Links, Mitte und Rechts gelten für die einzelne Zeile, Nummerierungen und Aufzählungen laufen mit Enter weiter.",
+    "Formenerkennung schlägt regelmäßige Formen mit runden Maßen vor (auch gleichschenkliges und rechtwinkliges Dreieck, Trapez). Form, Werte und Rundung lassen sich im Fenster ändern, „Striche behalten“ nimmt den Vorschlag zurück.",
+    "Strichstärken nach Liniengruppe je Blatt: 0,35, 0,5, 0,7 oder 1 mm für breite Linien, schmale Linien und Schrift passen sich an.",
     "Die Werkzeugleiste lässt sich anordnen: Schalter lange drücken oder Datei → Einstellungen → „Werkzeugleiste anordnen“."
    ]
   },
