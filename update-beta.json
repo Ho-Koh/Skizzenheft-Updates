@@ -1,15 +1,16 @@
 {
- "versionCode": 170016,
- "versionName": "0.17.0-beta16",
- "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta16/Skizzenheft_0.17.0-beta16.apk",
- "sha256": "bf6513ed68e747054e70291036967a0372404e055fbbc35cc449781801a1b06c",
- "size": 8486475,
+ "versionCode": 170017,
+ "versionName": "0.17.0-beta17",
+ "apk": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/v0.17.0-beta17/Skizzenheft_0.17.0-beta17.apk",
+ "sha256": "765a160bf1fa203cd14ac2e6fd5570af76a3f9046c7bd70957e95b044871d565",
+ "size": 8494667,
  "changes": [
   {
    "versionCode": 170099,
    "versionName": "0.17.0",
    "date": "2026-12-31",
    "items": [
+    "Neu: Maße beim Erstellen einblenden. An Konturen auf dem Blatt und an Körpern im 3D-Modell stehen die Maße direkt am Bild, antippen und den Wert eingeben. Mit „＋ Maß“ kommen eigene dazu, etwa der Abstand einer Bohrung von rechts. Sichtbar sind sie nur beim Erstellen und bei Auswahl.",
     "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar.",
     "Neu unter „Formen → Kontur zeichnen“: eine Kontur Punkt für Punkt setzen. Die Kantenmaße (a, b, c …) stellen die Form ein.",
     "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
