@@ -1,9 +1,9 @@
 {
- "versionCode": 170020,
- "versionName": "0.17.0-beta20",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta20/Skizzenheft-Linux_0.17.0-beta20.tar.gz",
- "sha256": "680be494dd754bf34016ac2089709240967780d385b90b5c3f46548644d5f69c",
- "size": 8521542,
+ "versionCode": 170021,
+ "versionName": "0.17.0-beta21",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta21/Skizzenheft-Linux_0.17.0-beta21.tar.gz",
+ "sha256": "03fda7e28aca339d0091369094df0ad50a7113b2645aa973fc0bb695f601e201",
+ "size": 8530177,
  "changes": [
   {
    "versionCode": 170099,
@@ -14,8 +14,10 @@
     "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar. Ordner lassen sich beim Hinzufügen suchen, und beim Öffnen einer Datei lässt sich ihr Ordner gleich mit speichern.",
     "Neu unter „Formen → Kontur zeichnen“: eine Kontur Punkt für Punkt setzen. Die Kantenmaße (a, b, c …) stellen die Form ein.",
     "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
-    "Neu: „Ansichten“ oben in der Leiste. Vorderansicht festlegen, Draufsicht und Seitenansichten daraus erzeugen lassen, mit verdeckten Kanten und Mittellinien. Tiefe und Abstand sind einstellbar, die Ansichten bleiben verknüpft.",
-    "Neu: „Ansichten → 3D-Modell erstellen“. Ein Werkstück aus Quadern, Zylindern, einer Kontur vom Blatt, Bohrungen und Taschen bauen, drehbar ansehen und Vorder-, Drauf- und Seitenansicht daraus zeichnen lassen. Ändert sich das Modell, ziehen Ansichten und Maße nach.",
+    "3D-Modell neu geordnet: oben eine feste Menüleiste mit Rückgängig, Wiederholen und allen Funktionen, links ein Navigator mit Modellbaum. Kontur oder Fläche am Modell antippen öffnet ihr Menü, mit „Kanten“ lassen sich Kanten für Rundung und Fase sammeln. Das Modell dreht sich jetzt auch nach links und rechts mit der Bewegung.",
+    "Zusammengehörige Werkzeuge und ihre Fenster haben dieselbe dezente Farbe. Leisten und Fenster lassen sich am Griff verschieben und behalten ihren Platz, doppelt tippen setzt sie zurück.",
+    "Neu: „Ansichten“ im 3D-Modell oder an der Auswahl. Vorderansicht festlegen, Draufsicht und Seitenansichten daraus erzeugen lassen, mit verdeckten Kanten und Mittellinien. Tiefe und Abstand sind einstellbar, die Ansichten bleiben verknüpft.",
+    "Neu: „3D-Modelle“. Ein Werkstück aus Quadern, Zylindern, einer Kontur vom Blatt, Bohrungen und Taschen bauen, drehbar ansehen und Vorder-, Drauf- und Seitenansicht daraus zeichnen lassen. Ändert sich das Modell, ziehen Ansichten und Maße nach.",
     "3D-Modell: Größe und Lage stehen getrennt. Die Lage lässt sich „mittig zu“ Werkstück oder einem früheren Schritt verankern und bleibt dann bei jeder Änderung mittig. Neu sind Rundungen und Fasen (Kanten im Bild antippen) sowie wählbare Radien an den Enden und am Grund von Nuten, Taschen und Absätzen.",
     "Maßstab je Seite: unter „Ansichten“ die üblichen Maßstäbe oder eine freie Angabe wie 1:2,5. Ansichten und Maße passen sich an, die Maßzahlen nennen weiter die wirkliche Größe.",
     "Mehrere Ansichten zusammen lassen sich nicht mehr verzerren, ihre Griffe ändern nur den Abstand.",
