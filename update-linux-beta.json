@@ -1,16 +1,16 @@
 {
- "versionCode": 170018,
- "versionName": "0.17.0-beta18",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta18/Skizzenheft-Linux_0.17.0-beta18.tar.gz",
- "sha256": "2362d744fcf976543baad2afe2dc17b9d5d736cd6a2c947ea7fbe37282d47148",
- "size": 8515763,
+ "versionCode": 170019,
+ "versionName": "0.17.0-beta19",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta19/Skizzenheft-Linux_0.17.0-beta19.tar.gz",
+ "sha256": "7baaada6b318dcdb32d5d77cf2c3cfce51f22db6fee175191db20c530b623848",
+ "size": 8516555,
  "changes": [
   {
    "versionCode": 170099,
    "versionName": "0.17.0",
    "date": "2026-12-31",
    "items": [
-    "Neu: Maße beim Erstellen einblenden. An Konturen auf dem Blatt und an Körpern im 3D-Modell stehen die Maße direkt am Bild, antippen und den Wert eingeben. Mit „＋ Maß“ kommen eigene dazu, etwa der Abstand einer Bohrung von rechts. Sichtbar sind sie nur beim Erstellen und bei Auswahl.",
+    "Neu: Maße beim Erstellen einblenden. An Konturen auf dem Blatt und an Körpern im 3D-Modell stehen die Maße direkt am Bild, antippen und den Wert eingeben. Mit „＋ Maß“ kommen eigene dazu, etwa der Abstand einer Bohrung von rechts. Sichtbar sind sie nur beim Erstellen und bei Auswahl. Im 3D-Modell lässt sich die Bezugskante eines Lagemaßes am grünen Griff auf eine andere Kante oder Mitte ziehen.",
     "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar.",
     "Neu unter „Formen → Kontur zeichnen“: eine Kontur Punkt für Punkt setzen. Die Kantenmaße (a, b, c …) stellen die Form ein.",
     "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
