@@ -1,9 +1,9 @@
 {
- "versionCode": 170017,
- "versionName": "0.17.0-beta17",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta17/Skizzenheft-Linux_0.17.0-beta17.tar.gz",
- "sha256": "64a3e6d16ca20c362d7e9b266c0fc94c871110ac9e7d110e84297f7742073912",
- "size": 8515438,
+ "versionCode": 170018,
+ "versionName": "0.17.0-beta18",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta18/Skizzenheft-Linux_0.17.0-beta18.tar.gz",
+ "sha256": "2362d744fcf976543baad2afe2dc17b9d5d736cd6a2c947ea7fbe37282d47148",
+ "size": 8515763,
  "changes": [
   {
    "versionCode": 170099,
@@ -22,7 +22,7 @@
     "Einzelne Linien, vor allem Mittellinien, greifen: im Werkzeug „Auswahl“ lange halten, dann am Ende verlängern oder kürzen und in der Mitte verschieben.",
     "„Stempel“ heißt jetzt „Symbole“: Zeichnungssymbole wie Schnittverlauf, Ansichtspfeil, Einzelheit, Bruchlinie, Senkungen, Neigung, Projektionsmethode und Schweißnähte. Die bisherigen Stempel stehen dort unter „Korrektur“.",
     "Oben umschalten zwischen „Zeichnen“, „3D-Modelle“ und „Schreiben“: jede Arbeitsweise zeigt nur die passenden Werkzeuge. Was fehlt, lässt sich unter „Werkzeugleiste anordnen“ einschalten.",
-    "Gewinde im 3D-Modell: M2 bis M30 aus der Liste oder eigene Werte, mit Kerndurchmesser, nutzbarer Gewindetiefe und Bohrspitze. Die Ansichten zeigen sie vereinfacht mit schmaler Linie und Dreiviertelkreis, Maße daran bekommen ein M.",
+    "Gewinde im 3D-Modell: M2 bis M30 aus der Liste oder eigene Werte, mit Kerndurchmesser, nutzbarer Gewindelänge und Kernloch mit 118°-Bohrspitze. Beide Tiefen stehen als Maß am 3D-Bild, die Bohrtiefe zählt ohne Spitze. Die Ansichten zeigen sie vereinfacht mit schmaler Linie und Dreiviertelkreis, Maße daran bekommen ein M.",
     "3D-Dateien importieren (STEP und STL): drehen, bohren, Taschen ergänzen und Ansichten daraus zeichnen. Die Datei wird in der Skizze mitgespeichert. Auch ganze Baugruppen als STL gehen; bei auffälliger Größe fragt die App nach der Einheit.",
     "Maße fangen nur noch Konturen und Mittellinien und enden genau darauf, auch an schrägen Kanten. Beim Verschieben bleiben sie an der Kontur; ausgewählte Maße zeigen ihre Punkte, die sich auf der Kontur verschieben lassen.",
     "Ebenen: Die aktive Ebene lässt sich ausblenden, die Anzeige stimmt wieder, und die Leiste ist so breit wie die Namen.",
