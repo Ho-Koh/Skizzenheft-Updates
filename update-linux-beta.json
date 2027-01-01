@@ -1,9 +1,9 @@
 {
- "versionCode": 170019,
- "versionName": "0.17.0-beta19",
- "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta19/Skizzenheft-Linux_0.17.0-beta19.tar.gz",
- "sha256": "7baaada6b318dcdb32d5d77cf2c3cfce51f22db6fee175191db20c530b623848",
- "size": 8516555,
+ "versionCode": 170020,
+ "versionName": "0.17.0-beta20",
+ "url": "https://github.com/Ho-Koh/Skizzenheft-Updates/releases/download/linux-v0.17.0-beta20/Skizzenheft-Linux_0.17.0-beta20.tar.gz",
+ "sha256": "680be494dd754bf34016ac2089709240967780d385b90b5c3f46548644d5f69c",
+ "size": 8521542,
  "changes": [
   {
    "versionCode": 170099,
@@ -11,7 +11,7 @@
    "date": "2026-12-31",
    "items": [
     "Neu: Maße beim Erstellen einblenden. An Konturen auf dem Blatt und an Körpern im 3D-Modell stehen die Maße direkt am Bild, antippen und den Wert eingeben. Mit „＋ Maß“ kommen eigene dazu, etwa der Abstand einer Bohrung von rechts. Sichtbar sind sie nur beim Erstellen und bei Auswahl. Im 3D-Modell lässt sich die Bezugskante eines Lagemaßes am grünen Griff auf eine andere Kante oder Mitte ziehen.",
-    "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar.",
+    "Dateiverwaltung mit mehreren Ordnern („Laufwerken“), auch aus Cloud-Apps, die Android in der Ordnerauswahl anbietet. Die zuletzt benutzten Dateien stehen oben, die Anzahl ist einstellbar. Ordner lassen sich beim Hinzufügen suchen, und beim Öffnen einer Datei lässt sich ihr Ordner gleich mit speichern.",
     "Neu unter „Formen → Kontur zeichnen“: eine Kontur Punkt für Punkt setzen. Die Kantenmaße (a, b, c …) stellen die Form ein.",
     "Maße steuern die Form: beim Eintragen oder Ändern eines Längen-, Radius- oder Durchmessermaßes an Kontur, Rechteck, Vieleck oder Kreis passt sich die Form an (Schalter „Maß steuert die Form“).",
     "Neu: „Ansichten“ oben in der Leiste. Vorderansicht festlegen, Draufsicht und Seitenansichten daraus erzeugen lassen, mit verdeckten Kanten und Mittellinien. Tiefe und Abstand sind einstellbar, die Ansichten bleiben verknüpft.",
